@@ -8,9 +8,9 @@ Organizer and vendor pages checked 2026-12-05. The companies are listed exhibito
 
 | Listed exhibitor | Candidate and comparison task | Online fallback and boundary |
 |---|---|---|
-| AMD [9] | Ryzen AI Software: can a reader trace a model choice to a supported execution provider and machine configuration? | Ryzen AI docs, 1.9.0 at access.[12] A configuration table is documentation, not a run. |
-| Intel [10] | OpenVINO: can a reader distinguish a converted model from one benchmarked on the selected device? | OpenVINO 2026.5 documentation.[13] A model-hub link is not evidence that a specific pairing works. |
-| Qualcomm [11] | AI Hub: can a reader take a named model, identify a target device and tell whether “optimized” means measured there? | AI Hub showed a Qwen3-4B model card.[14] A card label is a vendor claim, not an independent benchmark. |
+| AMD [9] | Ryzen AI Software: can a reader trace a model choice to a supported execution provider and machine configuration? | AMD’s Ryzen AI Software 1.9.0 release and pinned inference examples.[12] A configuration table is documentation, not a run. |
+| Intel [10] | OpenVINO: can a reader distinguish a converted model from one benchmarked on the selected device? | OpenVINO 2026.5.0 release notes.[13] A model-hub link is not evidence that a specific pairing works. |
+| Qualcomm [11] | AI Hub: can a reader take a named model, identify a target device and tell whether “optimized” means measured there? | AI Hub lists Qwen3-4B; the matching publisher card is pinned for replay.[14] A card label is a vendor claim, not an independent benchmark. |
 
 ## Repeat the same public task
 
@@ -40,6 +40,6 @@ Use the [existing guide](https://github.com/Pick-Your-AI/pick-your-ai-research/b
 [9] https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0013000001KaM7tAAF
 [10] https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0013000001LXENOAA5
 [11] https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=00130000008Rq1wAAC
-[12] https://ryzenai.docs.amd.com/en/latest
-[13] https://docs.openvino.ai/2026/index.html
-[14] https://aihub.qualcomm.com
+[12] [AMD Ryzen AI 1.9.0 release](https://github.com/amd/RyzenAI-SW/releases/tag/v1.9.0) · [Ryzen AI inference guide at the release commit](https://github.com/amd/RyzenAI-SW/blob/09a18d01bd14ea95bd66a4647590436f9c1ae8c3/LLM-examples/oga_api/README.md)
+[13] https://github.com/openvinotoolkit/openvino/releases/tag/2026.5.0
+[14] [Qualcomm AI Hub: Qwen3-4B](https://aihub.qualcomm.com/models/qwen3_4b) · [publisher card at the checked revision](https://huggingface.co/qualcomm/Qwen3-4B/blob/f7651d8e1ba64c36581aa8c343039619f250dd9a/README.md)
