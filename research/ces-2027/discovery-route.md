@@ -34,5 +34,5 @@ Send comparison questions to [Market program #47](https://github.com/Pick-Your-A
 [5] https://www.ces.tech/schedule/reality-rewired-where-digital-intelligence-meets-the-physical-world-presented-by-ucf
 [6] https://www.ces.tech/schedule/beyond-tokens-the-real-cost-of-ai-presented-by-ey
 [7] https://www.ces.tech/schedule/agentic-ai-at-the-edge-the-next-computing-frontier
-[8] https://www.ces.tech
+[8] https://www.ces.tech/podcasts/a-wristband-that-lets-you-feel-a-smile/
 [10] https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0013000001LXENOAA5
