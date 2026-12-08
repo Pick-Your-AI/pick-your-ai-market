@@ -1,0 +1,37 @@
+# Market & Competitive Intelligence Vocabulary Index
+
+Source map for `Pick-Your-AI/pick-your-ai-market` (`Refs #11`), grounded in the files on `main` and paired with [GLOSSARY.md](GLOSSARY.md), [ROADMAP.md](ROADMAP.md), and [llms.txt](llms.txt). This index locates where vocabulary, evidence rules, and governance boundaries live; it does not define terms itself or promote draft proposals into accepted policy.
+
+## Verification against `main`
+
+- `pick-your-ai-market` is a documentation-only workspace: it has no JSON schemas, SQL tables, code packages, or domain enum definitions on `main`.
+- Unlike the initial automated summary, `main` **does** contain [.github/workflows/pullfrog.yml](.github/workflows/pullfrog.yml) (a manually triggered `workflow_dispatch` agent workflow) and [paseo.json](paseo.json) (`git diff --check`). There is no automated research-validation CI workflow installed.
+- Technical schemas, compatibility rules, technical pricebooks, and the frozen v1 contract remain owned by [Pick-Your-AI/pick-your-ai-research](https://github.com/Pick-Your-AI/pick-your-ai-research). Acquisition, normalization, and publishing mechanics belong to [Pick-Your-AI/pick-your-ai-catalog-pipeline](https://github.com/Pick-Your-AI/pick-your-ai-catalog-pipeline).
+
+## Where vocabulary lives on `main`
+
+| Path | What lives here |
+| --- | --- |
+| [README.md](README.md) | Repository scope, the four research areas (`Competitors & Positioning`, `Customers & Demand`, `Pricing & Business Models`, `Product Strategy & Validation`), Project #2 coordination, evidence citation fields, handoff rule, and ownership boundaries with Research and Catalog Pipeline. |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Submission rules, primary-source and access-date rules, evidence-type distinctions, evidence manifest rule, Research `#40` contract-change boundary, `Refs`/`Closes` rules, escalation ladder, role dispositions, and private routing snapshot bounds (`--max-age-seconds`). |
+| [AGENTS.md](AGENTS.md) | Contributor agent rules, ownership and routing constraints, local vocabulary links, and the untrusted external-text / prompt-injection inoculation rule (`data-quality#9`). |
+| [SUPPORT.md](SUPPORT.md) | Public question intake, unresolved-decision routing limits, and confidential-material boundaries. |
+| [research/ces-2027/discovery-route.md](research/ces-2027/discovery-route.md) | CES 2027 discovery route, `stop record` fields, `program description` vs `attended` distinction, unit/baseline/exclusion rules, and Research/Sustainability handoff targets (`#47`, `#48`, `#528`, `pick-your-ai-sustainability#189`). |
+| [research/ces-2027/public-observation.md](research/ces-2027/public-observation.md) | CES 2027 public-observation field card, `observation row` template, evidence classes (`observed`, `documented`, `vendor claim`, `unknown`, `participant report`), `not stated` / `not observable` placeholders, hypotheses `H1`–`H3`, and `#63` fieldwork gate. |
+| [.github/PULL_REQUEST_TEMPLATE.md](.github/PULL_REQUEST_TEMPLATE.md) | PR review fields distinguishing local validation, research acceptance, and deployed behavior, plus optional routing context. |
+| [.github/ISSUE_TEMPLATE/question.md](.github/ISSUE_TEMPLATE/question.md) | Question intake fields and optional routing context (`Decision needed`, `Current responsible role`, `Prior disposition`, `Proposed next recipient`). |
+| [.github/showcase.yml](.github/showcase.yml) | Repository showcase display chips (`Market research`, `Competitors`, `Pricing`); display metadata only. |
+| [docs/images/.showcase.json](docs/images/.showcase.json) | Generated repository banner and card provenance metadata (`ct-std-v1`). |
+| [assets/PROMPTS.md](assets/PROMPTS.md) | Historical icon-generation prompt log; not an active ingestion prompt. |
+| [paseo.json](paseo.json) | Worktree setup/teardown messages and `git diff --check` script. |
+| [.github/workflows/pullfrog.yml](.github/workflows/pullfrog.yml) | Manually dispatched `workflow_dispatch` Pullfrog agent workflow taking caller `prompt` and `name` inputs. |
+
+## Vocabulary foundation files (proposed)
+
+| Path | Purpose |
+| --- | --- |
+| [INDEX.md](INDEX.md) | This repository-local vocabulary and source-of-truth index (`#11`). |
+| [GLOSSARY.md](GLOSSARY.md) | Draft mapping of market research concepts and ambiguous labels to `Knowledge-Base` upper classes and `term.*` IDs (`#12`). |
+| [ROADMAP.md](ROADMAP.md) | Local vocabulary and market-research milestones grounded in `#4`, `#5`, and `#11`–`#15` (`#14`). |
+| [llms.txt](llms.txt) | Static AI-reader entry point citing the pinned `Knowledge-Base` dictionary, ownership boundaries, and untrusted external text rules (`#15`). |
+| [.github/CODEOWNERS](.github/CODEOWNERS) | Proposed scoped review ownership for vocabulary foundation files (`#13`). |
