@@ -4,13 +4,25 @@ Prepared for [Market #5](https://github.com/Pick-Your-AI/pick-your-ai-market/iss
 
 ## Three adjacent alternatives worth checking
 
-Organizer and vendor pages checked 2026-12-05. The companies are listed exhibitors, not necessarily presenters of these products. No booth number was established from the three profiles. Use the linked public documentation if a demo is absent, private, or inaccessible. Do not open an account, upload a model, or run a paid job for this protocol.
+Organizer and vendor pages first checked 2026-12-05; the location/access addendum below was checked 2026-12-08. The companies are listed exhibitors, not necessarily presenters of these products. Use the linked public documentation if a demo is absent, private, or inaccessible. Do not open an account, upload a model, or run a paid job for this protocol.
 
 | Listed exhibitor | Candidate and comparison task | Online fallback and boundary |
 |---|---|---|
 | AMD [9] | Ryzen AI Software: can a reader trace a model choice to a supported execution provider and machine configuration? | AMD’s Ryzen AI Software 1.9.0 release and pinned inference examples.[12] A configuration table is documentation, not a run. |
 | Intel [10] | OpenVINO: can a reader distinguish a converted model from one benchmarked on the selected device? | OpenVINO 2026.5.0 release notes.[13] A model-hub link is not evidence that a specific pairing works. |
 | Qualcomm [11] | AI Hub: can a reader take a named model, identify a target device and tell whether “optimized” means measured there? | AI Hub lists Qwen3-4B; the matching publisher card is pinned for replay.[14] A card label is a vendor claim, not an independent benchmark. |
+
+### Organizer-listed locations and access limits
+
+The official exhibitor PDF is headed **CES 2027, Exhibitor Listing as of 12/8/26**.[15] These are location leads, not confirmed product demos or appointments. Page numbers count the first PDF page as page 1.
+
+| Exhibitor | Listed locator, checked 2026-12-08 | Planning boundary |
+|---|---|---|
+| AMD | **CP719**; also Venetian Palazzo Hospitality Suites, including numbered listings 2, 3 and 4 (PDF p. 3).[15] | The campus map places CP100–CP999 in LVCC Central Plaza.[18] Neither the listing nor map identifies a Ryzen AI Software demo or grants suite access. |
+| Intel | **Delfino** and rooms in the Lando, Marcello and Zeno groups, including **Lando 4201A** and **Zeno 4704** (PDF p. 55; full room list there).[15] | These room groups are on Venetian Level 4 in the campus map.[16] They are separate locators from the LVCC Intel panel in the [discovery route](discovery-route.md); OpenVINO demo content and walk-in access remain unverified. |
+| Qualcomm | **4901**, **Chambertin 1**, **Chambertin 2**, and multiple Wynn Encore Hospitality Suites listings (PDF p. 89).[15] | No checked source establishes which location, if any, will expose AI Hub or a public model/device comparison. Keep the online fallback available. |
+
+CES 2027 is January 6–9 in Las Vegas.[9–11] The organizer limits attendance to approved industry registrants aged 18 or older; it is not open to the general public.[17] Here, **public observation** means an openly presented product surface that the observer is authorized to access, not unrestricted entry. A public directory entry does not establish badge entitlement, suite invitation, a demonstration time, or permission to record people. Recheck the current directory/maps and access conditions before using a locator; if access is private or unconfirmed, use the documentation fallback. The #63 participant-work gate below is unchanged.
 
 ## Repeat the same public task
 
@@ -38,8 +50,21 @@ Use the [existing guide](https://github.com/Pick-Your-AI/pick-your-ai-research/b
 ## Sources
 
 [9] https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0013000001KaM7tAAF
+
 [10] https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0013000001LXENOAA5
+
 [11] https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=00130000008Rq1wAAC
+
 [12] [AMD Ryzen AI 1.9.0 release](https://github.com/amd/RyzenAI-SW/releases/tag/v1.9.0) · [Ryzen AI inference guide at the release commit](https://github.com/amd/RyzenAI-SW/blob/09a18d01bd14ea95bd66a4647590436f9c1ae8c3/LLM-examples/oga_api/README.md)
+
 [13] https://github.com/openvinotoolkit/openvino/releases/tag/2026.5.0
+
 [14] [Qualcomm AI Hub: Qwen3-4B](https://aihub.qualcomm.com/models/qwen3_4b) · [publisher card at the checked revision](https://huggingface.co/qualcomm/Qwen3-4B/blob/f7651d8e1ba64c36581aa8c343039619f250dd9a/README.md)
+
+[15] [CES official exhibitor listing](https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-list.cfm?export=pdf), header dated 2026-12-08; 138-page export checked that day. [AMD p. 3](https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-list.cfm?export=pdf#page=3), [Intel p. 55](https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-list.cfm?export=pdf#page=55), [Qualcomm p. 89](https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-list.cfm?export=pdf#page=89). The export can change; these page references describe the checked edition.
+
+[16] [CES Venetian campus map](https://www.ces.tech/media/nc4b3iqn/venetian-map-ces2027.pdf), map dated 2026-09-29, checked 2026-12-08; locations subject to change.
+
+[17] [CES registration information: Who Can Attend](https://www.ces.tech/attendee-guides/registration-information/), checked 2026-12-08.
+
+[18] [CES LVCC campus map](https://www.ces.tech/media/1kqatmqa/lvcc-map-ces-2027.pdf), map dated 2026-09-29, checked 2026-12-08; locations subject to change. Use the [current official floorplan entry point](https://exhibitors.ces.tech/8_0/floorplan/index.cfm) for a later recheck.
