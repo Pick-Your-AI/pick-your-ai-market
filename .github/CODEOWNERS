@@ -1,0 +1,8 @@
+# Scoped review ownership for market vocabulary foundation files (`Refs #13`).
+# GitHub branch-protection enforcement and team write access are configured separately.
+/INDEX.md             @Pick-Your-AI/lead-maintainers-market-competitive-intelligence
+/GLOSSARY.md          @Pick-Your-AI/lead-maintainers-market-competitive-intelligence
+/ROADMAP.md           @Pick-Your-AI/lead-maintainers-market-competitive-intelligence
+/llms.txt             @Pick-Your-AI/lead-maintainers-market-competitive-intelligence
+/AGENTS.md            @Pick-Your-AI/lead-maintainers-market-competitive-intelligence
+/.github/CODEOWNERS   @Pick-Your-AI/lead-maintainers-market-competitive-intelligence

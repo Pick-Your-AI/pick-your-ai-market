@@ -1,0 +1,18 @@
+# Market & Competitive Intelligence Roadmap (`draft`)
+
+Local milestones for `Pick-Your-AI/pick-your-ai-market` grounded in open issues [`#4`](https://github.com/Pick-Your-AI/pick-your-ai-market/issues/4), [`#5`](https://github.com/Pick-Your-AI/pick-your-ai-market/issues/5), and [`#11`–`#15`](https://github.com/Pick-Your-AI/pick-your-ai-market/issues/11). Status reflects documentation state only and does not assign ownership, accept research findings, or authorize outreach or deployment.
+
+| Milestone | Status | Grounded issues | Completion evidence needed |
+| --- | --- | --- | --- |
+| Publish local index, glossary, roadmap, and `llms.txt` | `in_progress` | `#11`, `#12`, `#14`, `#15` | Maintainer review and merge of [INDEX.md](INDEX.md), [GLOSSARY.md](GLOSSARY.md), [ROADMAP.md](ROADMAP.md), and [llms.txt](llms.txt). |
+| Confirm `CODEOWNERS` and vocabulary review gate | `planned` | `#13` | Confirm `@Pick-Your-AI/lead-maintainers-market-competitive-intelligence` acceptance, cross-repo write access on `Knowledge-Base`, and branch-protection enforcement for [.github/CODEOWNERS](.github/CODEOWNERS). |
+| Complete CES 2027 exhibitor and session discovery shortlist | `planned` | `#4` | Reconcile public-source shortlist and route in [discovery-route.md](research/ces-2027/discovery-route.md) (including separate exhibitor locator work in `#16`) and obtain receiving-owner acceptance on handoffs. |
+| Complete CES 2027 public-observation protocol and Research handoffs | `planned` | `#5` | Execute public-surface observation rows per [public-observation.md](research/ces-2027/public-observation.md), route hypotheses to `pick-your-ai-research#52` and competitor capabilities to `#49`, and keep any participant fieldwork gated on `#63`. |
+| Converge market glossary terms and select freezes in `Knowledge-Base` | `planned` | `#12`, `#14`, `Knowledge-Base#10` | Lead review of draft `term.market.*` / `term.evidence.*` IDs, upstream alignment with `pick-your-ai-research`, and transition of `vocab/pick-your-ai-market.yaml` from `handback: draft` to `ready` with explicit `freeze_request`. |
+| Verify `llms.txt`, `AGENTS.md` SSOT reference, and injection inoculation | `planned` | `#15`, `Knowledge-Base#11`, `data-quality#9` | Update [AGENTS.md](AGENTS.md) post-consolidation to reference frozen `Knowledge-Base` SSOT and test adversarial text fixtures against any workflow/agent reading external market text. |
+
+## Coordination notes
+
+- **Knowledge-Base handback:** The paired `Knowledge-Base` file `vocab/pick-your-ai-market.yaml` remains `handback: draft` with `freeze_request: []` until lead maintainers review the local definitions and confirm ownership.
+- **No ownership or enforcement claims:** Naming `@Pick-Your-AI/lead-maintainers-market-competitive-intelligence` in [.github/CODEOWNERS](.github/CODEOWNERS) scopes proposed review paths only; accepted operational ownership and GitHub branch-protection enforcement remain separate maintainer steps ([CONTRIBUTING.md](CONTRIBUTING.md#L38-L43)).
+- **Existing CES PR boundary:** Open PR `#16` (`research/ces-2027/*`) stays independent of this vocabulary foundation PR.
