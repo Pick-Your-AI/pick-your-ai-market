@@ -44,7 +44,7 @@ Rank is not partner interest. A listing is not a demo, an endorsement or a partn
 
 ## Proposed route
 
-Show hours: exhibits are open Wed 6 Jan 10:00–18:00, Thu 7 and Fri 8 Jan 09:00–18:00, Sat 9 Jan 09:00–16:00. CES Foundry at Fontainebleau is open Wed 6 Jan 10:00–18:00, and Thu 7 and Fri 8 Jan 09:00–18:00.[15] All conference sessions are seated first-come, first-served.[1] CES is trade-only, and registration rules apply.[17]
+Show hours: exhibits are open Wed 6 Jan 10:00–18:00, Thu 7 and Fri 8 Jan 09:00–18:00, Sat 9 Jan 09:00–16:00. CES Foundry at Fontainebleau is open Wed 6 Jan 10:00–18:00, and Thu 7 and Fri 8 Jan 09:00–18:00.[15] All conference sessions are seated first-come, first-served.[1] Access to the CES Foundry stages and Capri rooms at Fontainebleau depends on the pass type, and it is not confirmed for any team member. CES is trade-only, and registration rules apply.[17]
 
 ### Wednesday 6 January: LVCC North Hall
 
@@ -53,7 +53,7 @@ Show hours: exhibits are open Wed 6 Jan 10:00–18:00, Thu 7 and Fri 8 Jan 09:00
 
 ### Thursday 7 January: Fontainebleau, then a choice
 
-The best sessions for Q1 are at the same time on two campuses. One person cannot attend all of them.
+The best sessions for Q1 are at the same time on two campuses. One person cannot attend all of them. EY ends at 13:00 at Fontainebleau and rank 1 starts at 13:00 at LVCC N257, so one person cannot attend both. The transfer time between the two campuses is [gap]. No transfer is assumed in this plan.
 
 | Time | Fontainebleau (Level 4) | LVCC North Hall N257 |
 |---|---|---|
@@ -66,8 +66,8 @@ The best sessions for Q1 are at the same time on two campuses. One person cannot
 | 16:00–16:30 | Siemens & NVIDIA accelerator, Capri 4 (rank 11) | |
 
 - **Option A, one person, stay at Fontainebleau:** ranks 3, 5, 7, 2, 4, 11. This misses rank 1.
-- **Option B, one person, move to LVCC after UCF:** ranks 3, 5, 7, then 1 and 6. This misses EY (rank 2) and Multiverse (rank 4). The transfer time from Fontainebleau to N257 is [gap]. Check it on the official campus map.[18]
-- **Option C, two people:** one person does Option A, the other attends N257 from 13:00. Who attends is a team decision: [gap].
+- **Option B, one person, move to LVCC after UCF:** ranks 3, 5, 7, then 1 and 6. This person leaves Fontainebleau after UCF ends at 12:10, so they miss EY (rank 2), Multiverse (rank 4) and the Siemens & NVIDIA session (rank 11). The transfer time from Fontainebleau to N257 is [gap], so arrival at N257 by 13:00 is not confirmed. Check it on the official campus map.[18]
+- **Option C, two people:** one person does Option A. The other person attends N257 from 13:00 (ranks 1 and 6). This second person does not attend the Fontainebleau block, or leaves it before EY; the transfer time is [gap]. Who attends is a team decision: [gap].
 
 ### Friday 8 January: Venetian
 
