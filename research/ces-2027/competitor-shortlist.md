@@ -1,65 +1,72 @@
 # CES 2027 competitor shortlist and evidence grades
 
-Prepared for [Market #5](https://github.com/Pick-Your-AI/pick-your-ai-market/issues/5), task 1 and the grading part of task 3. It extends the three products in the [field card](public-observation.md) to eight. Use the field card's task, stop rules and row template for every candidate here. **Public sources only.** No contact, booking, account, upload or private exhibitor data was used.
+Prepared for [Market #5](https://github.com/Pick-Your-AI/pick-your-ai-market/issues/5), task 1 and the grading part of task 3. It extends the three products in the [field card](public-observation.md) to eight. Use the field card's task, stop rules, row template and evidence classes for every candidate here. **Public sources only.** No contact, booking, account, upload or private exhibitor data was used.
 
-Organizer pages for the five new rows were checked on **2026-12-10**. The three earlier rows keep their 2026-12-08 check in the field card. A listing is a location lead. It does not show which product is on display, a demo time, or that a person with your badge can enter.
+Organizer pages for the five new rows were checked on **2026-12-10**. The three earlier rows keep their 2026-12-08 check in the field card. An organizer listing gives a place to look. It does not show which product is on display, a demo time, or that a person with your badge can enter.
 
 ## How the eight were chosen
 
-1. **Direct competitors first.** The Research landscape catalog ([#48](https://github.com/Pick-Your-AI/pick-your-ai-research/issues/48)) names the nearest substitutes. On 2026-12-10, an exhibitor-name search of the CES directory returned no result for Hugging Face, Ollama, OpenRouter, Runpod, Artificial Analysis, Vast.ai, LM Studio, Unsloth, Dify, n8n or LangChain.[1] A name search can miss a product shown inside a partner's space, so this is "not listed under that name", not "absent from CES".
-2. **Then adjacent vendors.** Each remaining row is a listed exhibitor with a public product surface that helps someone pair a model, a runtime and a device. That is the same choice Pick Your AI helps with. These are adjacent alternatives, not proven direct substitutes.
-3. **Rule for each row:** a current organizer listing, one comparison question, and an official online fallback that a reviewer can read without an account.
+1. **Catalog names searched first.** The Research landscape catalog ([#48](https://github.com/Pick-Your-AI/pick-your-ai-research/issues/48), `research/market/competitors.json`) has 40 entries. Two are classed `Direct competitor`: Flocci Ask / Stack Builder and ModelFit. On 2026-12-10, an exhibitor-name search of the CES directory found no listing for any of the 40 products, or for the company or project names the catalog gives as their operators.[1] Two searches returned only unrelated companies ("Arena" and "Vast"). A name search can miss a product shown in a partner's space. So the result is "not listed under that name", not "absent from CES".
+2. **Then adjacent vendors.** Each new row is a listed exhibitor with a public product page that helps someone pair a model, a runtime and a device. Pick Your AI helps with the same choice. These rows are adjacent alternatives, not proven direct substitutes. Other AI hardware exhibitors were listed (for example Tenstorrent) but were not checked as candidates. This step is a judgement and another reviewer could pick differently.
+3. **Rule for each row:** a current organizer listing, one comparison question, and an official online fallback. If part of the fallback needs an account or an application, the row says so.
 
 ## Shortlist
 
-| # | Exhibitor and product | Why it is relevant | CES locator (organizer listing) | Official online fallback, checked 2026-12-10 | Grade boundary for this source |
+| # | Exhibitor and product | Why it is relevant | CES locator (organizer listing) | Official online fallback | Grade boundary for this source |
 |---|---|---|---|---|---|
-| 1 | AMD: Ryzen AI Software | See the [field card](public-observation.md). | See the field card (checked 2026-12-08). | See the field card. | See the field card. |
-| 2 | Intel: OpenVINO | See the field card. | See the field card (checked 2026-12-08). | See the field card. | See the field card. |
-| 3 | Qualcomm: AI Hub | See the field card. | See the field card (checked 2026-12-08). | See the field card. | See the field card. |
-| 4 | Microsoft: Foundry Local | It ships a curated model catalog and says it picks the execution provider and "the best-performing variant" for the device. That is a stack choice made for the user. | Wynn Encore Hospitality Suites, 6 listings.[2] | Microsoft Learn: *What is Foundry Local?*[7] | The listed features are `documented`. "Best-performing" for a given device is a `vendor claim` until a reviewer sees the variant and a measurement. |
-| 5 | NVIDIA: TensorRT-LLM | Its support matrix pairs model architectures with GPU architectures. Readers use it to rule a pairing in or out. | Fontainebleau meeting rooms, 17 listings (for example Capri 10 and Capri 11). One sponsored session, *Physical AI From Concept to Production*.[3] | TensorRT-LLM support matrix.[8] | A listed pairing is `documented`. The page says unlisted GPU architectures are not developed or tested by the team and get community support only. Record "not tested by vendor", not "does not work". |
-| 6 | Arm: Kleidi | Arm says Kleidi speeds up models inside common frameworks (PyTorch, ExecuTorch, llama.cpp) on Arm CPUs. A builder must decide if that changes a device choice. | Venetian Level 3, Lido 3102 and Lido 3103.[4] | Arm Kleidi overview page.[9] | Speed-up figures on the page ("up to" 18 times, an "estimated" 12 times) are `vendor claim`s. Each needs its baseline, model and device before it can be compared. |
-| 7 | MediaTek: NeuroPilot | Toolkit and NPU simulator for on-device AI on MediaTek chips. It helps estimate performance before hardware is chosen. | LVCC Central Hall, booth 23017.[5] | NeuroPilot portal.[10] | The portal is public, but the SDK and platform documents need an access application. Without approved access, mark capability rows `not observable` with that reason. Do not apply for access for this protocol. |
-| 8 | Liquid AI: Liquid Foundation Models library | It publishes small open-weight models with per-format and per-runtime guidance for phones, laptops and other devices. That is a model-first route to the same choice. | Wynn Encore Hospitality Suites, 2 listings.[6] | Liquid AI model library documentation.[11] | Its own page says a downloadable format does not establish every runtime's support for it. Grade a model × runtime pair `documented` only when the model page names that runtime. |
+| 1 | AMD: Ryzen AI Software | Can a reader trace a model choice to a supported execution provider and machine? | In the [field card](public-observation.md), checked 2026-12-08. | In the field card. | In the field card. |
+| 2 | Intel: OpenVINO | Can a reader tell a converted model from one measured on the selected device? | In the field card, checked 2026-12-08. | In the field card. | In the field card. |
+| 3 | Qualcomm: AI Hub | Can a reader tell whether "optimized" means measured on the target device? | In the field card, checked 2026-12-08. | In the field card. | In the field card. |
+| 4 | Microsoft: Foundry Local | It has a curated model catalog. Microsoft says it selects the execution provider and "the best-performing variant" for the device. So it makes a stack choice for the user. | Wynn Encore Hospitality Suites, 6 listings.[2] | Microsoft Learn: *What is Foundry Local?*, checked 2026-12-10.[7] | The listed features are `documented`. "Best-performing" for a given device is a `vendor claim` until a reviewer sees which variant ran and a measurement. |
+| 5 | NVIDIA: TensorRT-LLM | Its support matrix lists supported models and supported GPU architectures. A builder can check both lists before choosing a GPU. | Fontainebleau meeting rooms, 17 listings (for example Capri 10 and Capri 11). One sponsored session, *Physical AI From Concept to Production*.[3] | TensorRT-LLM support matrix, checked 2026-12-10.[8] | The model list and the GPU list are separate. Each one is `documented`. A specific model × GPU pair is not documented by this page: grade it `unknown` unless another source shows it. The page says the team does not develop or test on unlisted GPU architectures. Record "not tested by vendor", not "does not work". |
+| 6 | Arm: Kleidi | Arm says Kleidi speeds up models in common frameworks (PyTorch, ExecuTorch, llama.cpp) on Arm CPUs. A builder must decide if that changes the device choice. | Venetian Level 3, Lido 3102 and Lido 3103.[4] | Arm Kleidi overview page, checked 2026-12-10.[9] | The speed-up figures on the page ("up to" 18 times, an "estimated" 12 times) are `vendor claim`s. Each one needs its baseline, model and device before a comparison. |
+| 7 | MediaTek: NeuroPilot | Tools and an NPU simulator for on-device AI on MediaTek chips. MediaTek says the simulator helps estimate performance in early-stage AI development. | LVCC Central Hall, booth 23017.[5] | NeuroPilot portal, checked 2026-12-10.[10] | The portal links public "Platforms" and "AI Simulator" pages. Grade from those pages. The SDK and platform documents need an access application: mark only rows that need those documents `not observable`, with that reason. Do not apply for access for this protocol. |
+| 8 | Liquid AI: Liquid Foundation Models library | It publishes open-weight models with guidance on format and runtime for phones, laptops and other devices. It starts the same choice from the model side. | Wynn Encore Hospitality Suites, 2 listings.[6] | Liquid AI model library documentation, checked 2026-12-10.[11] | The page says a downloadable format does not establish every runtime's support for it. Grade a model × runtime pair `documented` only when the model page names that runtime. |
 
-**Not a ranking.** Row order is the order of work, not a judgement of threat or quality. Products are not confirmed as shown at CES. If a booth has no relevant demo, use the fallback and label the row `program description` or `documented`, not `observed`.
+**Not a ranking.** Row order is the order of work. It does not say which product is a bigger competitor or a better product. No product is confirmed as shown at CES. If a booth has no relevant demo, use the fallback. Grade from the fallback, so the result can be `documented` or `vendor claim`, never `observed`.
 
 ## Evidence grades
 
-Use the four classes from the field card. Do not add new classes in field notes.
+Use the classes in the [field card](public-observation.md) without change: `observed`, `documented`, `vendor claim`, `unknown`, and `participant report` only for #63-approved research. This file adds no class. The notes below show how to apply the classes to these eight sources.
 
-| Grade | Use it when | Do not use it when |
-|---|---|---|
-| `observed` | The reviewer saw a named action and its result, on a named device and version, at the booth or in a public demo. | The result was on a slide, in a video, or told by staff. |
-| `documented` | A public, dated vendor document states the capability or pairing. | The document only says a format exists or a model is "optimized". |
-| `vendor claim` | The vendor asserts it (stage, slide, page, staff) without a run or document that shows it. Keep "up to", "estimated" and missing baselines word for word. | Never upgrade a vendor claim because several sources repeat it. |
-| `unknown` | Evidence is missing or conflicts. | — |
+- `observed` needs a named action and its result that the reviewer saw. A slide, a video or a statement from staff is not `observed`. If the version is not given, write `not stated`, as the field card says.
+- `documented` needs a public vendor document that describes the capability. Record the access date, because most of these pages have no version. A page that only says a format exists or a model is "optimized" does not document that a pair works.
+- `vendor claim`: keep "up to", "estimated" and any missing baseline word for word. Several sources that repeat a claim do not make it `documented`.
+- `not observable` is the field card's placeholder for a surface the reviewer could not reach (private room, account needed, application needed, no demo). Give the reason. A row marked `not observable` gets no evidence class.
 
-Two extra labels describe access, not capability: `not observable` (with the reason: private room, account needed, application needed, no demo) and `participant report` (only after [Research #63](https://github.com/Pick-Your-AI/pick-your-ai-research/issues/63) accepts the method). A second reviewer must be able to reach the same grade from the locator alone.
+A second reviewer must be able to reach the same grade from the locator alone.
 
 ## Aggregate report format
 
-Report one table per CES visit. Count rows from the field card template (`candidate | task | surface/version | date | exact action | outcome | evidence class | public locator | limits`). Do not report people.
+Make one table for the whole CES trip. Count rows from the field card template (`candidate | task | surface/version | date | exact action | outcome | evidence class | public locator | limits`). Count by candidate and task. Do not report people.
 
-| Candidate | Rows attempted | observed | documented | vendor claim | unknown | not observable (reason) |
-|---|---|---|---|---|---|---|
-| [name] | [n] | [n] | [n] | [n] | [n] | [n] ([reasons]) |
-| **Total** | [n] | [n] | [n] | [n] | [n] | [n] |
+| Candidate | Task | Rows attempted | observed | documented | vendor claim | unknown | not observable (reasons) |
+|---|---|---|---|---|---|---|---|
+| [name] | [task] | [n] | [n] | [n] | [n] | [n] | [n] ([reasons]) |
+| **Total** | | [n] | [n] | [n] | [n] | [n] | [n] |
 
-Under the table, list in plain sentences: which surfaces were unavailable and why; any change to a locator against this sheet; and which rows go to [#49](https://github.com/Pick-Your-AI/pick-your-ai-research/issues/49) (capabilities) or [#52](https://github.com/Pick-Your-AI/pick-your-ai-research/issues/52) (hypotheses). Eight vendor-chosen demos are not a sample of the market. Do not report shares, prevalence, demand or willingness to pay.
+The last five columns are exclusive. They add up to "Rows attempted". `participant report` rows are not in this table. Report them only through [Research #63](https://github.com/Pick-Your-AI/pick-your-ai-research/issues/63), after #63 accepts the method.
+
+Under the table, write in plain sentences:
+
+- which surfaces were not available, and why;
+- any locator that changed from this sheet;
+- which rows go to [#49](https://github.com/Pick-Your-AI/pick-your-ai-research/issues/49) (capabilities) and which go to [#52](https://github.com/Pick-Your-AI/pick-your-ai-research/issues/52) (hypotheses).
+
+Eight demos chosen by vendors are not a sample of the market. Do not report shares, prevalence, demand or willingness to pay.
 
 ## Limits
 
-- Organizer data can change before 2027-01-06. Recheck every locator on the day before use.
-- Direct competitors were searched by exhibitor name only. Keyword and partner-booth searches were not done.
-- The product named in each row is an inference from public vendor pages. No source checked here links that product to a CES booth.
-- Fallback pages are unversioned web pages. Record the access date with each row. The TensorRT-LLM and Liquid AI pages may change without notice.
-- AMD, Intel and Qualcomm locators were not rechecked for this file.
+- Organizer data can change before 2027-01-06. Recheck every locator on the day before you use it.
+- The catalog was searched by exhibitor name only. Keyword and partner-booth searches were not done.
+- The product in each row is an inference from public vendor pages. No source checked here links that product to a CES booth.
+- The fallback pages have no version. Record the access date with each row. These pages can change without notice.
+- The Microsoft Learn page says it was written with AI assistance. Treat it as Microsoft's own documentation, with the same limits as other vendor pages.
+- The AMD, Intel and Qualcomm locators were not rechecked for this file.
 
 ## Sources
 
-[1] CES 2027 exhibitor directory, exhibitor-name search, https://exhibitors.ces.tech/8_0/index.cfm, searched 2026-12-10. Tenstorrent returned a listing in the same run as a positive control.
+[1] CES 2027 exhibitor directory, exhibitor-name search, https://exhibitors.ces.tech/8_0/index.cfm, searched 2026-12-10. The searches covered each product name in the 40 entries, and each company or project operator name where the catalog gives one (people's names were not searched), in `research/market/competitors.json` at Research `main` on that day. Tenstorrent returned a listing in the same runs, which shows the search worked.
 
 [2] Microsoft, https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=00130000008Rq2VAAS, checked 2026-12-10.
 
