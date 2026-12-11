@@ -19,7 +19,7 @@ Follow the [organization contribution rules](https://github.com/Pick-Your-AI/.gi
 
 ## Review and validation
 
-Before requesting review, run `git diff --check`, inspect Markdown rendering, verify local links and check that source citations support the stated claims. Report exactly what was checked and any access or evidence limitations. There is no research-validation program in this documentation-only repository. The only workflows are `brand-check.yml` (brand kit check, warn mode) and `pullfrog.yml` (manual agent run). Neither checks research content, links or citations.
+Before requesting review, run `git diff --check`, inspect Markdown rendering, verify local links and check that source citations support the stated claims. Report exactly what was checked and any access or evidence limitations. There is no research-validation program in this documentation-only repository. The workflows are `brand-check.yml` (brand kit check, warn mode), `pullfrog.yml` (manual agent run) and `docs-check.yml`. `docs-check.yml` runs `python scripts/check_docs.py --repo Pick-Your-AI/pick-your-ai-market`: local links and heading anchors must resolve, with no trailing whitespace or conflict markers. No workflow checks research content, external links or citations.
 
 Request independent review under the organization rules. Link related work with `Refs`; use `Closes` only after the issue's acceptance criteria and receiving handoffs are actually complete. Creating a document, merging a PR or closing an issue does not establish measured product capabilities.
 
