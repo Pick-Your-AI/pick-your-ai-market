@@ -5,7 +5,7 @@ Source map for `Pick-Your-AI/pick-your-ai-market` (`Refs #11`), grounded in the 
 ## Verification against `main`
 
 - `pick-your-ai-market` is a documentation-only workspace: it has no JSON schemas, SQL tables, code packages, or domain enum definitions on `main`.
-- Unlike the initial automated summary, `main` **does** contain [.github/workflows/pullfrog.yml](.github/workflows/pullfrog.yml) (a manually triggered `workflow_dispatch` agent workflow) and [paseo.json](paseo.json) (`git diff --check`). There is no automated research-validation CI workflow installed.
+- Unlike the initial automated summary, `main` **does** contain [.github/workflows/pullfrog.yml](.github/workflows/pullfrog.yml) (a manually triggered `workflow_dispatch` agent workflow) and [paseo.json](paseo.json) (`git diff --check`). There is no automated research-validation CI workflow installed; `docs-check.yml` checks only links, anchors and whitespace.
 - Technical schemas, compatibility rules, technical pricebooks, and the frozen v1 contract remain owned by [Pick-Your-AI/pick-your-ai-research](https://github.com/Pick-Your-AI/pick-your-ai-research). Acquisition, normalization, and publishing mechanics belong to [Pick-Your-AI/pick-your-ai-catalog-pipeline](https://github.com/Pick-Your-AI/pick-your-ai-catalog-pipeline).
 
 ## Where vocabulary lives on `main`
@@ -24,6 +24,7 @@ Source map for `Pick-Your-AI/pick-your-ai-market` (`Refs #11`), grounded in the 
 | [docs/images/.showcase.json](docs/images/.showcase.json) | Generated repository banner and card provenance metadata (`ct-std-v1`). |
 | [assets/PROMPTS.md](assets/PROMPTS.md) | Historical icon-generation prompt log; not an active ingestion prompt. |
 | [paseo.json](paseo.json) | Worktree setup/teardown messages and `git diff --check` script. |
+| [.github/workflows/docs-check.yml](.github/workflows/docs-check.yml), [scripts/check_docs.py](scripts/check_docs.py) | CI check on every pull request: relative and own-repository links resolve, heading anchors exist, no trailing whitespace or conflict markers. It does not fetch external links or judge content. |
 | [.github/workflows/pullfrog.yml](.github/workflows/pullfrog.yml) | Manually dispatched `workflow_dispatch` Pullfrog agent workflow taking caller `prompt` and `name` inputs. |
 
 ## Vocabulary foundation files (proposed)
