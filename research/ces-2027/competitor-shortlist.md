@@ -36,6 +36,8 @@ Use the classes in the [field card](public-observation.md) without change: `obse
 
 A second reviewer must be able to reach the same grade from the locator alone.
 
+Do not photograph or film an exhibitor's product without that exhibitor's permission. The CES 2027 hospitality suite exhibitor guide forbids it and lets exhibitors report it to security [12]. A photo is not needed for any grade, and the [field card](public-observation.md) already keeps photos out of Git.
+
 ## Aggregate report format
 
 Make one table for the whole CES trip. Count rows from the field card template (`candidate | task | surface/version | date | exact action | outcome | evidence class | public locator | limits`). Count by candidate and task. Do not report people.
@@ -87,3 +89,5 @@ Eight demos chosen by vendors are not a sample of the market. Do not report shar
 [10] https://neuropilot.mediatek.com/, checked 2026-12-10.
 
 [11] https://docs.liquid.ai/lfm/models/complete-library, checked 2026-12-10.
+
+[12] CES 2027 Exhibitor Guide: Cosmopolitan Hospitality Suites, "Photography/Video Regulations", https://www.ces.tech/media/utpitnum/ces-2027-cosmo-hospitality-suite-exhibitor-guide-final.pdf, checked 2026-12-11. This is the suite guide; a 2027 rule for the main show floor was not found.
