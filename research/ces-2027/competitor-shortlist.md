@@ -36,7 +36,7 @@ Use the classes in the [field card](public-observation.md) without change: `obse
 
 A second reviewer must be able to reach the same grade from the locator alone.
 
-Do not photograph or film an exhibitor's product without that exhibitor's permission. The CES 2027 hospitality suite exhibitor guide forbids it and lets exhibitors report it to security [12]. A photo is not needed for any grade, and the [field card](public-observation.md) already keeps photos out of Git.
+Do not photograph or film an exhibitor's product without that exhibitor's permission. The source for this rule covers only the Cosmopolitan hospitality suites: the CES 2027 guide for those suites allows cameras, but forbids pictures or video of an exhibitor's product without that exhibitor's permission, and lets exhibitors report it to security [12]. No 2027 rule for the show floor or other venues was found. Apply the same rule there as a safe default, not as a CES rule. A photo is not needed for any grade, and the [field card](public-observation.md) already keeps photos out of Git.
 
 ## Aggregate report format
 
