@@ -109,7 +109,7 @@ All organizer pages were read on 2026-12-10.
 
 [6] https://www.ces.tech/schedule/agentic-ai-at-the-edge-the-next-computing-frontier/
 
-[7] https://www.ces.tech/schedule/reality-rewired-where-digital-intelligence-meets-the-physical-world-presented-by-ucf/
+[7] https://www.ces.tech/schedule/reality-rewired-when-digital-intelligence-meets-our-physical-world-presented-by-ucf/
 
 [8] https://www.ces.tech/schedule/beyond-the-chip-turning-power-water-and-land-resilience-into-ai-advantage/
 
