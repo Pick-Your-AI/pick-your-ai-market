@@ -1,5 +1,7 @@
 # Market & Competitive Intelligence Roadmap (`draft`)
 
+**Branded copies:** [PDF, Word and web page](https://github.com/Pick-Your-AI/Knowledge-Base/tree/main/documents/roadmaps/market)
+
 Local milestones for `Pick-Your-AI/pick-your-ai-market` grounded in open issues [`#4`](https://github.com/Pick-Your-AI/pick-your-ai-market/issues/4), [`#5`](https://github.com/Pick-Your-AI/pick-your-ai-market/issues/5), and [`#11`–`#15`](https://github.com/Pick-Your-AI/pick-your-ai-market/issues/11). Status reflects documentation state only and does not assign ownership, accept research findings, or authorize outreach or deployment.
 
 | Milestone | Status | Grounded issues | Completion evidence needed |
