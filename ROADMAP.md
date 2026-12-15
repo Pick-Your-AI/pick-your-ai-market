@@ -17,4 +17,4 @@ Local milestones for `Pick-Your-AI/pick-your-ai-market` grounded in open issues 
 
 - **Knowledge-Base handback:** The paired `Knowledge-Base` file `vocab/pick-your-ai-market.yaml` remains `handback: draft` with `freeze_request: []` until lead maintainers review the local definitions and confirm ownership.
 - **No ownership or enforcement claims:** Naming `@Pick-Your-AI/lead-maintainers-market-competitive-intelligence` in [.github/CODEOWNERS](.github/CODEOWNERS) scopes proposed review paths only; accepted operational ownership and GitHub branch-protection enforcement remain separate maintainer steps ([CONTRIBUTING.md](CONTRIBUTING.md#L38-L43)).
-- **Existing CES PR boundary:** Open PR `#16` (`research/ces-2027/*`) stays independent of this vocabulary foundation PR.
+- **Existing CES PR boundary:** PR `#16` (`research/ces-2027/*`) merged on 2026-12-08, independent of this vocabulary foundation PR.
