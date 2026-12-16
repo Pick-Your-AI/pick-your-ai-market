@@ -1,0 +1,26 @@
+# Keeps INDEX.md (issue #11) true: local links resolve, every tracked file is
+# listed or excluded with a reason, and cited terms appear in the linked files.
+name: index-check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: index-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  index-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Check INDEX.md against the repository
+        run: python3 -m unittest tests.test_index -v
