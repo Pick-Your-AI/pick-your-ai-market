@@ -3,7 +3,7 @@
  "evidence": {
   "config_sha256": "300b5450ece5975a6c6b35a7550fd3e8921fad5cd5d31a727fdd69af2f4db4e1",
   "inputs": {
-   "description": "Competitive intelligence, market validation, customer research, and product differentiation for Pick Your AI, the PCPartPicker for AI.",
+   "description": "Track competitive intelligence, market validation and differentiation for Pick Your AI, inspired by PCPartPicker.",
    "icon_sha256": "056f61ac0a8a82ab11fbf16769f86c30b825d117c2b726d6ed198f49bb394501",
    "language": "Python",
    "license": "MIT",
@@ -17,17 +17,13 @@
     "market-research",
     "pcpartpicker",
     "pick-your-ai",
-    "pricing"
+    "pricing",
+    "workspace"
    ],
    "type": "workspace",
    "visibility": "public"
   },
-  "missing": [
-   "generation:docs/images/banner.png",
-   "generation:docs/images/card.svg",
-   "staged:docs/images/banner.png",
-   "staged:docs/images/card.svg"
-  ],
+  "missing": [],
   "outputs": {
    "README.md": {
     "sha256": "824595e3fc30b37502251b07d9250c8b22ebe5c3c169064de9444979919956ce"
@@ -43,9 +39,9 @@
   "scope": "recorded-outputs",
   "version": 1
  },
- "fingerprint": "569af4d7be11d0d8b29ef4b5eb098b3960432f63cd3df1d03f25d4c00959b72c",
+ "fingerprint": "7639ee7925ddd85da133c911a39bace256de29a56dcabfd0f0af1fea6c43ea89",
  "inputs": {
-  "description": "Competitive intelligence, market validation, customer research, and product differentiation for Pick Your AI, the PCPartPicker for AI.",
+  "description": "Track competitive intelligence, market validation and differentiation for Pick Your AI, inspired by PCPartPicker.",
   "icon_sha256": "056f61ac0a8a82ab11fbf16769f86c30b825d117c2b726d6ed198f49bb394501",
   "language": "Python",
   "license": "MIT",
@@ -59,7 +55,8 @@
    "market-research",
    "pcpartpicker",
    "pick-your-ai",
-   "pricing"
+   "pricing",
+   "workspace"
   ],
   "type": "workspace",
   "visibility": "public"
@@ -102,7 +99,7 @@
      "text": "Pricing"
     }
    ],
-   "fingerprint": "9e2925d9a95a5959afc5d58fc64a312207e4dccf32cee060b396db043890129a",
+   "fingerprint": "7639ee7925ddd85da133c911a39bace256de29a56dcabfd0f0af1fea6c43ea89",
    "icon_source": "override",
    "px": [
     2560,
@@ -110,32 +107,22 @@
    ],
    "repository_id": 1437739257,
    "scale": 2,
-   "sha256": "92dfbf5064ea38ba4dd96e7d4a63f53d1c8165b3c4b47f274ae53464b8cd0a7b",
-   "staged_description": {
-    "live_description_sha256": "4137ea0fb19793c2d717e6c73840c0d8f385c3db3c6c5e527f82a960b3551e60",
-    "sha256": "4c70549f8e106f17272669579f644759f49b7e6e4a1d1424077893244c622836",
-    "text": "Track competitive intelligence, market validation and differentiation for Pick Your AI, inspired by PCPartPicker."
-   }
+   "sha256": "92dfbf5064ea38ba4dd96e7d4a63f53d1c8165b3c4b47f274ae53464b8cd0a7b"
   },
   "card.svg": {
    "bytes": 35134,
-   "fingerprint": "9e2925d9a95a5959afc5d58fc64a312207e4dccf32cee060b396db043890129a",
+   "fingerprint": "7639ee7925ddd85da133c911a39bace256de29a56dcabfd0f0af1fea6c43ea89",
    "repository_id": 1437739257,
-   "sha256": "bd1b4b432519bdf2af5c74ab11f1bfc65e5d13d665357514631f1b53036ebc34",
-   "staged_description": {
-    "live_description_sha256": "4137ea0fb19793c2d717e6c73840c0d8f385c3db3c6c5e527f82a960b3551e60",
-    "sha256": "4c70549f8e106f17272669579f644759f49b7e6e4a1d1424077893244c622836",
-    "text": "Track competitive intelligence, market validation and differentiation for Pick Your AI, inspired by PCPartPicker."
-   }
+   "sha256": "bd1b4b432519bdf2af5c74ab11f1bfc65e5d13d665357514631f1b53036ebc34"
   }
  },
  "provenance": {
-  "fingerprint": "569af4d7be11d0d8b29ef4b5eb098b3960432f63cd3df1d03f25d4c00959b72c",
+  "fingerprint": "7639ee7925ddd85da133c911a39bace256de29a56dcabfd0f0af1fea6c43ea89",
   "first_run_at": "2026-12-18T02:07:04Z",
-  "last_changed_at": "2026-12-18T02:09:02Z",
-  "last_run_at": "2026-12-18T02:09:02Z",
+  "last_changed_at": "2026-12-18T20:19:45Z",
+  "last_run_at": "2026-12-18T20:19:45Z",
   "publisher": "CompleteTech LLC",
-  "run_count": 2,
+  "run_count": 3,
   "skill": "github-showcase-skill",
   "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
   "skill_version": "1.0.0",
