@@ -28,7 +28,7 @@ Source map for `Pick-Your-AI/pick-your-ai-market` (`Refs #11`), grounded in the 
 | [assets/PROMPTS.md](assets/PROMPTS.md) | Historical icon-generation prompt log; not an active ingestion prompt. |
 | [paseo.json](paseo.json) | Worktree setup/teardown messages and `git diff --check` script. |
 | [.github/workflows/pullfrog.yml](.github/workflows/pullfrog.yml) | Manually dispatched `workflow_dispatch` Pullfrog agent workflow taking caller `prompt` and `name` inputs. |
-| [.github/workflows/brand-check.yml](.github/workflows/brand-check.yml), [.brand-check.yml](.brand-check.yml) | Reusable brand kit check (`kit-ref: v1`, `mode: warn`) and its exception lists (`ignore`, `allow`); brand rules, not market vocabulary. |
+| [.github/workflows/brand-check.yml](.github/workflows/brand-check.yml), [.brand-check.yml](.brand-check.yml) | Reusable brand kit check (`kit-ref: 565eda4400e3b813a83e972c481a79468612d6d3`, `mode: warn`) and its exception lists (`ignore`, `allow`); brand rules, not market vocabulary. |
 | [.github/workflows/index-check.yml](.github/workflows/index-check.yml), [tests/test_index.py](tests/test_index.py) | Index check on every pull request: local links, tracked-file coverage (`NOT_INDEXED` exclusions with reasons) and term citations in this table. |
 | [LICENSE](LICENSE) | `MIT License` terms for the repository contents. |
 
