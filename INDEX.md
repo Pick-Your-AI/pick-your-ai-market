@@ -5,7 +5,7 @@ Source map for `Pick-Your-AI/pick-your-ai-market` (`Refs #11`), grounded in the 
 ## Verification against `main`
 
 - `pick-your-ai-market` is a documentation-only workspace: it has no JSON schemas, SQL tables, code packages, or domain enum definitions on `main`.
-- Unlike the initial automated summary, `main` **does** contain [.github/workflows/pullfrog.yml](.github/workflows/pullfrog.yml) (a manually triggered `workflow_dispatch` agent workflow) and [paseo.json](paseo.json) (`git diff --check`). There is no automated research-validation CI workflow installed.
+- Unlike the initial automated summary, `main` **does** contain [.github/workflows/pullfrog.yml](.github/workflows/pullfrog.yml) (a manually triggered `workflow_dispatch` agent workflow) and [paseo.json](paseo.json) (`git diff --check`). There is no automated research-validation CI workflow installed; `docs-check.yml` checks only links, anchors and whitespace.
 - Technical schemas, compatibility rules, technical pricebooks, and the frozen v1 contract remain owned by [Pick-Your-AI/pick-your-ai-research](https://github.com/Pick-Your-AI/pick-your-ai-research). Acquisition, normalization, and publishing mechanics belong to [Pick-Your-AI/pick-your-ai-catalog-pipeline](https://github.com/Pick-Your-AI/pick-your-ai-catalog-pipeline).
 - `main` also runs two checks on every pull request and push to `main`: [.github/workflows/brand-check.yml](.github/workflows/brand-check.yml) (Pick Your AI brand kit check in warn mode, configured by [.brand-check.yml](.brand-check.yml)) and [.github/workflows/index-check.yml](.github/workflows/index-check.yml), which runs [tests/test_index.py](tests/test_index.py) to keep this index true: every local link resolves, every tracked file is listed here or excluded with a reason, and every backticked term in the table below appears in the file its row links to. Neither checks research content or citations.
 
@@ -27,6 +27,7 @@ Source map for `Pick-Your-AI/pick-your-ai-market` (`Refs #11`), grounded in the 
 | [docs/images/.showcase.json](docs/images/.showcase.json) | Generated repository banner and card provenance metadata (`ct-std-v1`). |
 | [assets/PROMPTS.md](assets/PROMPTS.md) | Historical icon-generation prompt log; not an active ingestion prompt. |
 | [paseo.json](paseo.json) | Worktree setup/teardown messages and `git diff --check` script. |
+| [.github/workflows/docs-check.yml](.github/workflows/docs-check.yml), [scripts/check_docs.py](scripts/check_docs.py) | CI check on every pull request: relative and own-repository links resolve, heading anchors exist, no trailing whitespace or conflict markers. It does not fetch external links or judge content. |
 | [.github/workflows/pullfrog.yml](.github/workflows/pullfrog.yml) | Manually dispatched `workflow_dispatch` Pullfrog agent workflow taking caller `prompt` and `name` inputs. |
 | [.github/workflows/brand-check.yml](.github/workflows/brand-check.yml), [.brand-check.yml](.brand-check.yml) | Reusable brand kit check (`kit-ref: v1`, `mode: warn`) and its exception lists (`ignore`, `allow`); brand rules, not market vocabulary. |
 | [.github/workflows/index-check.yml](.github/workflows/index-check.yml), [tests/test_index.py](tests/test_index.py) | Index check on every pull request: local links, tracked-file coverage (`NOT_INDEXED` exclusions with reasons) and term citations in this table. |
