@@ -1,0 +1,27 @@
+# Keeps llms.txt and the prompt-injection inoculation rules (issue #15) true:
+# llms.txt shape and links, the inoculation rule in llms.txt and AGENTS.md, the
+# agent entry-point inventory, and a scan of tracked text for AI-addressed text.
+name: llms-check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: llms-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  llms-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Check llms.txt and the inoculation rules
+        run: python3 -m unittest tests.test_llms -v

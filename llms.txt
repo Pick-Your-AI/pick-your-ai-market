@@ -10,11 +10,14 @@
 - [Local vocabulary & research roadmap](ROADMAP.md)
 - [Contribution, evidence, and routing rules](CONTRIBUTING.md)
 - [Agent instructions](AGENTS.md)
+- [Agent entry points and fixture candidates](AGENTS.md#agent-entry-points-and-fixture-candidates): where outside text reaches an agent in this repository, and which files and records should feed adversarial fixtures
+- [Inoculation and llms.txt check](tests/test_llms.py): keeps this file and the inoculation rules true, and scans tracked text for directives addressed to an AI
 - [Support and private-intake limits](SUPPORT.md)
 
 ## Shared Knowledge-Base & upstream boundaries
 
 - [Knowledge-Base dictionary (pinned commit 2927363)](https://github.com/Pick-Your-AI/Knowledge-Base/tree/2927363c509d91bd800086ca124be5f181ae9a02/dictionary): resolve canonical `upper.*` and `term.*` IDs and check each concept's status (`frozen` vs `draft`).
+- [Research Contract v1](https://github.com/Pick-Your-AI/pick-your-ai-research/tree/main/contracts/v1): field definitions for catalog records, owned by research; market findings hand off to it and never redefine it.
 - [Knowledge-Base consolidation roadmap #10](https://github.com/Pick-Your-AI/Knowledge-Base/issues/10): tracks cross-repo convergence; `vocab/pick-your-ai-market.yaml` remains `draft` until accepted.
 - [Pick-Your-AI/pick-your-ai-research](https://github.com/Pick-Your-AI/pick-your-ai-research): owns technical component schemas, compatibility rules, technical pricebooks, frozen v1 contracts (`#40`), and participant fieldwork approval (`#63`).
 - [Pick-Your-AI/pick-your-ai-catalog-pipeline](https://github.com/Pick-Your-AI/pick-your-ai-catalog-pipeline): owns data acquisition, normalization, and catalog publishing mechanics.
