@@ -1,4 +1,5 @@
-for: Pick-Your-AI/pick-your-ai-market
+for: Pick-Your-AI/pick-your-ai-market-research
+icon: assets/icon.png
 chips:
   key:
     - Market research
